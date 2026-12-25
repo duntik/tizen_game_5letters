@@ -74,6 +74,8 @@ Tests: `sh five-letters/tests/run_all.sh` (Python + Playwright with Chromium; bo
 
 Code: MIT — see [LICENSE](LICENSE). The word lists keep their own licences, listed above.
 
+Found a problem? [Open an issue](https://github.com/duntik/tizen_game_5letters/issues/new/choose) — please include your TV model and app version.
+
 ---
 
 ## Русский
@@ -135,3 +137,5 @@ Chromium, оба языка). Картинки в `docs/` пересоздаёт
 ### Лицензия
 
 Код — MIT, см. [LICENSE](LICENSE). У словарей свои лицензии, они перечислены выше.
+
+Нашли проблему? [Откройте issue](https://github.com/duntik/tizen_game_5letters/issues/new/choose) — укажите, пожалуйста, модель телевизора и версию приложения.
